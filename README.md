@@ -1,9 +1,12 @@
 # MAC-Address-Harvester
 Python Script to Sniff Mac Addresses from captured Wifi Packets and Graph them in a Pie Chart by Vendor
+Utilizes the CSV MAC Address Vendor export available from https://maclookup.app/
+
+Mind my dust, I am currently working on refactoring this script for Python3 and updated Libraries
 
 ## Installation
 ```
-git clone git@github.com:gurustave/MAC-Address-Harvester.git
+git clone git@github.com:ExploitSage/MAC-Address-Harvester.git
 cd MAC-Address-Harvester/
 virtualenv venv
 source venv/bin/activate
@@ -14,7 +17,7 @@ pip install -r requirements.txt
 ```
 source venv/bin/activate
 sudo airmon-ng start <interface>
-sudo python macharvester.py [OPTIONS]
+sudo $(which python) macharvester.py [OPTIONS]
 sudo airmon-ng stop <interface>
 ```
 
